@@ -955,13 +955,13 @@
       },
       "status": {
         "youtube": "Posted",
-        "tiktok": "Not Posted"
+        "tiktok": "Scheduled"
       },
       "views": {
         "youtube": 0,
         "tiktok": 0
       },
-      "notes": "YT Nov 27 7:00 PM. TikTok pending",
+      "notes": "YT Nov 27 7:00 PM. | TikTok @deltamcorg scheduled Dec 1 8:00 PM",
       "addedAt": "2026-11-26T19:45:21.926Z"
     },
     {
