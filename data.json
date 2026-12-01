@@ -1100,13 +1100,13 @@
     {
       "id": "vmx5asrga9dp",
       "creator": "MineRune",
-      "title": "You've been playing Minecraft wrong 😭 (v21)https://youtube.com/shorts/r3ifvgnLMtg",
+      "title": "You've been playing Minecraft wrong 😭 (v21)",
       "links": {
-        "youtube": "",
+        "youtube": "https://youtube.com/shorts/r3ifvgnLMtg",
         "tiktok": ""
       },
       "status": {
-        "youtube": "Not Posted",
+        "youtube": "Posted",
         "tiktok": "Not Posted"
       },
       "views": {
